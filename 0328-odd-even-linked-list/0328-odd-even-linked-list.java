@@ -10,10 +10,10 @@
  */
 class Solution {
     public ListNode oddEvenList(ListNode head) {
-      ListNode d1=new ListNode(-1);
+      ListNode d1=new ListNode(-1);//odd
       ListNode d2=new ListNode(-1);
-      ListNode t1=d1;
-      ListNode t2=d2;
+      ListNode t1=d1;//odd
+      ListNode t2=d2;//even 
       int i=1;
       ListNode t= head;
       while(t!=null){
