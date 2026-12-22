@@ -1,20 +1,22 @@
 class Solution {
     public int maxFrequencyElements(int[] nums) {
-        HashMap<Integer,Integer> freq=new HashMap<>();
-        int mx=0;
+        HashMap<Integer,Integer>mpp=new HashMap<>();
+        int max=0;
+        int s=0;
         for(int i=0;i<nums.length;i++){
-            freq.put(nums[i],freq.getOrDefault(nums[i],0)+1);
+            
+            mpp.put(nums[i],mpp.getOrDefault(nums[i],0)+1);
+            max=Math.max(max,mpp.get(nums[i]));
+
         }
-        for(int i:freq.values()){
-            mx=Math.max(mx,i);
-        }
-        int total=0;
-        for(int i:freq.values()){
-            if(i==mx){
-                total+=i;
+        for(int freq: mpp.values()){
+            if(freq==max){
+                s+=freq;
             }
         }
-        return total;
+        return s;
 
-    }
+
+        }
+    
 }
